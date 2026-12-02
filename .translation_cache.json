@@ -1523,5 +1523,9 @@
   "Browser Use: open source browser agent infrastructure": "浏览器使用：开源浏览器代理基础设施",
   "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的万物图书馆Alexandria。",
   "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps": "🚀 适用于 macOS 的开源应用程序的超赞列表。https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-  "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控您的电脑。"
+  "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控您的电脑。",
+  "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.": "您可以信赖的由代理编写的代码：针对Claude Code和其他编码代理的审核、QA、破坏性命令防护以及附带自身证据的PR。",
+  "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.": "开源实时全球情报仪表板、REST API和MCP服务器——实时地缘政治、冲突、航运瓶颈、市场和国家风险。",
+  "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含的 HTML + SVG。无阴影。无Mermaid杂乱。",
+  "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.": "隐身版 Chromium，可通过所有机器人检测测试。具有源代码级指纹补丁的即插即用 Playwright 替代品。已通过 50 多项测试。"
 }
