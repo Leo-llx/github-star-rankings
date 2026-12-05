@@ -1538,5 +1538,6 @@
   "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
   "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
   "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/GkcryMnJDM",
-  "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.": "该项目已永久停止维护，所有历史代码已彻底删除。该项目已永久停止维护，所有源代码已被删除。"
+  "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.": "该项目已永久停止维护，所有历史代码已彻底删除。该项目已永久停止维护，所有源代码已被删除。",
+  "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools": "对任何事物进行逆向工程，重塑一切。对从应用程序行为到原生二进制文件的任何内容进行逆向工程。   Discord：                  https://discord.gg/reatools"
 }
