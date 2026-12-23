@@ -1597,5 +1597,7 @@
   "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
   "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "超过3,913项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
   "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。": "从Java面试到头部+AI全栈开发，覆盖Java、Go、Python、计算机基础、数据库、全局、高并发、系统设计、AI应用开发和AI编程。",
-  "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨": "在任意聊天工具中打造你想要的 AI Agent。/ 在每个聊天中构建您的 AI 智能体的基石。/ AstrBot 是一款 AI 智能体助手与开发框架，集成了众多即时通讯平台、大语言模型、插件和 AI 功能。✨"
+  "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨": "在任意聊天工具中打造你想要的 AI Agent。/ 在每个聊天中构建您的 AI 智能体的基石。/ AstrBot 是一款 AI 智能体助手与开发框架，集成了众多即时通讯平台、大语言模型、插件和 AI 功能。✨",
+  "Open-source agent for terminal, web, and desktop. Contributions always welcome!": "适用于终端、网页和桌面端的开源代理。我们始终欢迎您的贡献！",
+  "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.": "无审查 AI 图片和视频生成器 — 免费的 AI 图片和视频生成工作室，提供 1000 多种模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。自托管，采用 MIT 许可证。"
 }
