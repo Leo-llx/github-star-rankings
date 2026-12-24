@@ -1600,5 +1600,8 @@
   "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨": "在任意聊天工具中打造你想要的 AI Agent。/ 在每个聊天中构建您的 AI 智能体的基石。/ AstrBot 是一款 AI 智能体助手与开发框架，集成了众多即时通讯平台、大语言模型、插件和 AI 功能。✨",
   "Open-source agent for terminal, web, and desktop. Contributions always welcome!": "适用于终端、网页和桌面端的开源代理。我们始终欢迎您的贡献！",
   "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.": "无审查 AI 图片和视频生成器 — 免费的 AI 图片和视频生成工作室，提供 1000 多种模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。自托管，采用 MIT 许可证。",
-  "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "超过3,925项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。"
+  "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "超过3,925项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+  "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info": "DeepTutor：终身个性化辅导。开源主页： https://deeptutor.info",
+  "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.": "用于多模型聊天和工作流自动化的开源 AI 工作空间。使用技能、MCP 和计算机操作功能构建 AI 代理。",
+  "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.": "现代 Windows 任务管理器 · 一款使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。"
 }
