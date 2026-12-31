@@ -1621,5 +1621,6 @@
   "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "超过4,039项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
   "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.": "多平台自动代理客户端，支持 Sing-box、X-ray、TUIC、Hysteria、Reality、Trojan、SSH 等。它是一款开源、安全且无广告的客户端。",
   "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。": "从Java面试到头部+AI全栈开发，覆盖Java、Go、Python、计算机基础、数据库、全局、高并发、系统设计、AI应用开发和Agent面试。",
-  "A Claude skill that turns vibecoded, AI-looking UI into a designed interface": "一种 Claude 技能，可将采用氛围编码、看起来像 AI 的 UI 转换为经过设计的界面"
+  "A Claude skill that turns vibecoded, AI-looking UI into a designed interface": "一种 Claude 技能，可将采用氛围编码、看起来像 AI 的 UI 转换为经过设计的界面",
+  "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验。仅适用于桌面设备。"
 }
