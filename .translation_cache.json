@@ -1628,5 +1628,7 @@
   "🕵️‍♂️ Collect a dossier on a person by username from 30K websites": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案",
   "The batteries-included build tool for the web. 📦🚀": "功能齐全的 Web 构建工具。📦🚀",
   "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.": "自托管的自主渗透测试平台，具备可重放的证据包、确定性Go验证器和隔离的沙盒。",
-  "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.": "从0.7秒的音频中克隆宠物的声音。通过物理声道为任何人类和任何物种生成实时声音。这不是人工智能。"
+  "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.": "从0.7秒的音频中克隆宠物的声音。通过物理声道为任何人类和任何物种生成实时声音。这不是人工智能。",
+  "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.": "将任何想法、计划或代码库转化为交互式图表或一页式答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill 和 MCP 服务器。",
+  "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。": "轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI、MCP 服务器、CLI、桌面端和 Docker。| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。"
 }
